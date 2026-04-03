@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand | Products</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">
+                <img src="assets/Layout/Brand/logo-colored.png" alt="Brand" class="logo-img">
+
+            </a>
+
+            <div class="search-form">
+                <input type="text" class="search-input" placeholder="Search">
+                <select class="search-category">
+                    <option value="">All category</option>
+                    <option value="electronics">Electronics</option>
+                </select>
+                <button class="search-btn">Search</button>
+            </div>
+
+            <div class="header-actions">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <a href="profile.html" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-user"></i></span>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-message"></i></span>
+                    <span>Message</span>
+                </a>
+                <a href="profile.html" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-heart"></i></span>
+                    <span>Orders</span>
+                </a>
+                <a href="cart.html" class="action-item">
+                    <span class="action-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge" style="display: none;">0</span>
+                    </span>
+                    <span>My cart</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <div class="container header-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#categories"><i class="fa-solid fa-bars" style="margin-right:6px;"></i> All
+                            category</a></li>
+                    <li><a href="index.html#deals">Hot offers</a></li>
+                    <li><a href="#">Gift boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Menu item</a></li>
+                    <li><a href="#contact">Help <i class="fa-solid fa-chevron-down"
+                                style="font-size:12px; margin-left:4px;"></i></a></li>
+                </ul>
+                <div class="nav-controls">
+                    <div class="nav-lang">
+                        <select class="lang-select">
+                            <option value="en">English, USD</option>
+                            <option value="ur">Urdu, PKR</option>
+                        </select>
+                    </div>
+                    <div class="nav-ship">
+                        <span>Ship to</span>
+                        <img src="https://flagcdn.com/w20/de.png" alt="DE" class="ship-flag" id="header-ship-flag"
+                            style="width: 18px; border-radius: 2px;">
+                        <select class="ship-select" id="header-ship-select">
+                            <option value="de">DE</option>
+                            <option value="us">US</option>
+                            <option value="cn">CN</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> > <a href="#">Electronics</a> > <span>Gadgets</span>
+        </div>
+
+        <div class="page-layout">
+            <!-- Sidebar -->
+            <aside class="sidebar-filter">
+                <div class="filter-group">
+                    <div class="filter-title">Category <i class="fa-solid fa-chevron-up"></i></div>
+                    <div class="filter-content">
+                        <ul class="filter-list">
+                            <li class="checkbox-item">
+                                <input type="checkbox" id="cat-apparel">
+                                <label for="cat-apparel">Apparel & Accessories</label>
+                            </li>
+                            <li class="checkbox-item">
+                                <input type="checkbox" id="cat-curd">
+                                <label for="cat-curd">Clay curd pot</label>
+                            </li>
+                            <li class="checkbox-item">
+                                <input type="checkbox" id="cat-elec">
+                                <label for="cat-elec">Electronics</label>
+                            </li>
+                            <li class="checkbox-item">
+                                <input type="checkbox" id="cat-mobile">
+                                <label for="cat-mobile">Mobile Accessory</label>
+                            </li>
+                            <li class="checkbox-item">
+                                <input type="checkbox" id="cat-phones">
+                                <label for="cat-phones">Smart Phones</label>
+                            </li>
+                        </ul>
+                        <a href="#" class="see-all-link">See all</a>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title">Price range <i class="fa-solid fa-chevron-up"></i></div>
+                    <div class="filter-content">
+                        <div class="range-slider-wrap">
+                            <div class="range-slider-fill"></div>
+                            <div class="range-handle" style="left: 0%;"></div>
+                            <div class="range-handle" style="left: 100%;"></div>
+                        </div>
+                        <div class="price-range-inputs">
+                            <div class="price-input-group">
+                                <label>Min</label>
+                                <input type="text" class="price-input-box" value="9.5">
+                            </div>
+                            <div class="price-input-group">
+                                <label>Max</label>
+                                <input type="text" class="price-input-box" value="999.5">
+                            </div>
+                        </div>
+                        <button class="filter-apply-btn">Apply</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title">Ratings <i class="fa-solid fa-chevron-up"></i></div>
+                    <div class="filter-content">
+                        <div class="rating-filter-item">
+                            <input type="checkbox" id="rate-5">
+                            <div class="rating-stars-list">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="rating-score">5.0</span>
+                        </div>
+                        <div class="rating-filter-item">
+                            <input type="checkbox" id="rate-4">
+                            <div class="rating-stars-list">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                            </div>
+                            <span class="rating-score">4.0+</span>
+                        </div>
+                        <div class="rating-filter-item">
+                            <input type="checkbox" id="rate-3">
+                            <div class="rating-stars-list">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                            </div>
+                            <span class="rating-score">3.0+</span>
+                        </div>
+                        <div class="rating-filter-item">
+                            <input type="checkbox" id="rate-2">
+                            <div class="rating-stars-list">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                            </div>
+                            <span class="rating-score">2.0+</span>
+                        </div>
+                        <div class="rating-filter-item">
+                            <input type="checkbox" id="rate-1">
+                            <div class="rating-stars-list">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                                <i class="fa-solid fa-star empty"></i>
+                            </div>
+                            <span class="rating-score">1.0+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group collapsed">
+                    <div class="filter-title">Brands <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="filter-content">
+                        <ul class="filter-list">
+                            <li class="checkbox-item"><input type="checkbox" id="brand-samsung"><label
+                                    for="brand-samsung">Samsung</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="brand-apple"><label
+                                    for="brand-apple">Apple</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="brand-nike"><label
+                                    for="brand-nike">Nike</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="brand-ikea"><label
+                                    for="brand-ikea">IKEA</label></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="filter-group collapsed">
+                    <div class="filter-title">Features <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="filter-content">
+                        <ul class="filter-list">
+                            <li class="checkbox-item"><input type="checkbox" id="feat-wireless"><label
+                                    for="feat-wireless">Wireless</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="feat-smart"><label
+                                    for="feat-smart">Smart Home</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="feat-leather"><label
+                                    for="feat-leather">Leather</label></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="filter-group collapsed">
+                    <div class="filter-title">Condition <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="filter-content">
+                        <ul class="filter-list">
+                            <li class="checkbox-item"><input type="checkbox" id="cond-new"><label
+                                    for="cond-new">New</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="cond-used"><label
+                                    for="cond-used">Used</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="cond-refurb"><label
+                                    for="cond-refurb">Refurbished</label></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="filter-group collapsed" style="border: none;">
+                    <div class="filter-title">Manufacturer <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="filter-content">
+                        <ul class="filter-list">
+                            <li class="checkbox-item"><input type="checkbox" id="mfg-china"><label for="mfg-china">Made
+                                    in China</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="mfg-usa"><label for="mfg-usa">Made in
+                                    USA</label></li>
+                            <li class="checkbox-item"><input type="checkbox" id="mfg-germany"><label
+                                    for="mfg-germany">Made in Germany</label></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Products Content -->
+            <div class="products-area">
+                <div class="products-header">
+                    <div class="status-line">25 items in <strong>All Categories</strong></div>
+                    <div class="header-controls">
+                        <label class="verified-only">
+                            <input type="checkbox"> Verified only
+                        </label>
+                        <select class="sort-select">
+                            <option>Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest</option>
+                        </select>
+                        <div class="view-toggle">
+                            <button class="view-btn active"><i class="fa-solid fa-table-cells-large"></i></button>
+                            <button class="view-btn"><i class="fa-solid fa-bars"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list grid-view">
+                    <!-- Item 1 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=1"><img
+                                    src="assets/Layout/alibaba/Image/cloth/image 26.png" alt="Blue Polo"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $15.99
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.2</span>
+                            </div>
+                            <a href="product-details.html?id=1" class="product-card-title">Blue Polo Shirt</a>
+                            <p class="product-desc">Durable and stylish denim backpack with multiple compartments for
+                                daily travel.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=2"><img
+                                    src="assets/Layout/alibaba/Image/cloth/image 30.png" alt="Grey Polo"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $18.50
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.5</span>
+                            </div>
+                            <a href="product-details.html?id=2" class="product-card-title">Grey Polo Shirt</a>
+                            <p class="product-desc">Classic cut blue blazer for office and formal wear, made with
+                                high-quality blend.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=3"><img src="assets/Layout/alibaba/Image/cloth/2 1.png"
+                                    alt="Brown Jacket"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $85.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.8</span>
+                            </div>
+                            <a href="product-details.html?id=3" class="product-card-title">Winter Brown Jacket</a>
+                            <p class="product-desc">Thick insulated parker jacket with fur-lined hood for extreme cold
+                                protection.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=4"><img
+                                    src="assets/Layout/alibaba/Image/cloth/image 24.png" alt="Leather Jacket"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $45.99
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.3</span>
+                            </div>
+                            <a href="product-details.html?id=4" class="product-card-title">Genuine Leather Bifold
+                                Wallet</a>
+                            <p class="product-desc">Compact leather wallet with multiple card slots and elegant blue
+                                finish.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=5"><img
+                                    src="assets/Layout/alibaba/Image/cloth/Bitmap (2).png" alt="Blazer"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $120.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.9</span>
+                            </div>
+                            <a href="product-details.html?id=5" class="product-card-title">Classic Blue Cotton Jean
+                                Shorts</a>
+                            <p class="product-desc">Regular fit blue denim shorts with five pockets and zip fly closure.
+                                events.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=6"><img
+                                    src="assets/Layout/alibaba/Image/cloth/image 26.png" alt="Coat"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $65.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.1</span>
+                            </div>
+                            <a href="product-details.html?id=6" class="product-card-title">Winter Long Coat</a>
+                            <p class="product-desc">Versatile denim carry bag for casual utility and everyday errands.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=7"><img src="assets/Image/tech/image 29.png"
+                                    alt="Wallet"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $25.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.6</span>
+                            </div>
+                            <a href="product-details.html?id=7" class="product-card-title">Genuine Leather Wallet</a>
+                            <p class="product-desc">High-fidelity gaming headset with active noise cancellation and
+                                ergonomic fit.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 8 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=8"><img src="assets/Image/tech/image 85.png"
+                                    alt="Card holder"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $15.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.0</span>
+                            </div>
+                            <a href="product-details.html?id=8" class="product-card-title">Leather Card Holder</a>
+                            <p class="product-desc">Efficient electric kettle with temperature control and rapid boil
+                                technology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 9 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=9"><img src="assets/Image/tech/image 34.png" alt="Bag"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $35.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.4</span>
+                            </div>
+                            <a href="product-details.html?id=9" class="product-card-title">Professional Business
+                                Laptop</a>
+                            <p class="product-desc">Sleek and powerful laptop designed for corporate professionals and
+                                remote work.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 10 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=10"><img src="assets/Image/tech/image 23.png"
+                                    alt="Laptop"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $899.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.7</span>
+                            </div>
+                            <a href="product-details.html?id=10" class="product-card-title">High Performance Gaming
+                                Laptop</a>
+                            <p class="product-desc">Equipped with the latest GPU and high-refresh screen for seamless
+                                gaming.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 11 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=11"><img src="assets/Image/tech/image 32.png"
+                                    alt="Cam"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $299.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.5</span>
+                            </div>
+                            <a href="product-details.html?id=11" class="product-card-title">Action Camera 4K Ultra
+                                HD</a>
+                            <p class="product-desc">Capture your adventures in stunning detail with waterproof and
+                                shockproof tech.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 12 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=12"><img src="assets/Image/tech/image 33.png"
+                                    alt="Headphones"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $49.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.8</span>
+                            </div>
+                            <a href="product-details.html?id=12" class="product-card-title">Wireless Noise Cancelling
+                                Headphones</a>
+                            <p class="product-desc">Experience pure sound and silence with long-lasting battery and
+                                quick charging.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 13 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=13"><img src="assets/Image/interior/1.png" alt="Chair"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $120.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.9</span>
+                            </div>
+                            <a href="product-details.html?id=13" class="product-card-title">Modern Ergonomic Office
+                                Chair</a>
+                            <p class="product-desc">Comfortable seating with lumbar support and adjustable height for
+                                office use.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 14 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=14"><img src="assets/Image/interior/3.png" alt="Sofa"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $450.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.6</span>
+                            </div>
+                            <a href="product-details.html?id=14" class="product-card-title">Luxurious Fabric Modular
+                                Sofa</a>
+                            <p class="product-desc">Soft cushions and durable fabric, perfect for a modern living room
+                                setup.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 15 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=15"><img src="assets/Image/interior/6.png" alt="Mixer"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $89.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.4</span>
+                            </div>
+                            <a href="product-details.html?id=15" class="product-card-title">Multi-Speed Stand Kitchen
+                                Mixer</a>
+                            <p class="product-desc">Professional grade mixer for baking and cooking, with multiple
+                                attachments.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 16 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=16"><img src="assets/Image/interior/7.png"
+                                    alt="Blender"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $59.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.3</span>
+                            </div>
+                            <a href="product-details.html?id=16" class="product-card-title">High-Power Pulse Food
+                                Blender</a>
+                            <p class="product-desc">Perfect for smoothies and soups with strong stainless steel blades.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 17 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=17"><img src="assets/Image/interior/8.png"
+                                    alt="Appliance"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $199.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.8</span>
+                            </div>
+                            <a href="product-details.html?id=17" class="product-card-title">Smart Countertop Microwave
+                                Oven</a>
+                            <p class="product-desc">Quick cooking with preset menus and elegant mirror finish design.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 18 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=18"><img src="assets/Image/interior/9.png"
+                                    alt="Coffee"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $75.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.5</span>
+                            </div>
+                            <a href="product-details.html?id=18" class="product-card-title">Automatic Espresso Coffee
+                                Maker</a>
+                            <p class="product-desc">Brew barista-quality coffee at home with milk frother and easy
+                                controls.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 19 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=19"><img src="assets/Image/interior/image 89.png"
+                                    alt="Light"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $35.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.4</span>
+                            </div>
+                            <a href="product-details.html?id=19" class="product-card-title">Vintage Industrial Desk
+                                Lamp</a>
+                            <p class="product-desc">Solid build with warm light, ideal for study and decorative
+                                workspace.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 20 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=20"><img src="assets/Image/interior/image 93.png"
+                                    alt="Smart"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $149.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.7</span>
+                            </div>
+                            <a href="product-details.html?id=20" class="product-card-title">Home Security Camera
+                                System</a>
+                            <p class="product-desc">360-degree view with night vision and motion alerts for your peace
+                                of mind.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 21 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=21"><img
+                                    src="assets/Layout/alibaba/Image/interior/image 90.png" alt="Decor"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $25.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.5</span>
+                            </div>
+                            <a href="product-details.html?id=21" class="product-card-title">Ceramic Decorative Flower
+                                Vase</a>
+                            <p class="product-desc">Elegant handmade vase for table centerpieces and home decoration.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 22 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=22"><img
+                                    src="assets/Layout/alibaba/Image/tech/image 86.png" alt="Phone"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $799.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.8</span>
+                            </div>
+                            <a href="product-details.html?id=22" class="product-card-title">Flagship Smartphone 5G
+                                Ready</a>
+                            <p class="product-desc">Ultra-fast processor and professional triple camera system for
+                                creators.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 23 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=23"><img src="assets/Image/tech/6.png" alt="Tech"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $45.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-regular fa-star empty"></i>
+                                </div>
+                                <span class="rating-num">4.2</span>
+                            </div>
+                            <a href="product-details.html?id=23" class="product-card-title">Smart Home Hub &
+                                Controller</a>
+                            <p class="product-desc">Control all your smart devices from one place with voice assistant
+                                integration.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 24 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=24"><img src="assets/Image/tech/8.png" alt="Watch"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $199.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.6</span>
+                            </div>
+                            <a href="product-details.html?id=24" class="product-card-title">Fitness Tracker Smart
+                                Watch</a>
+                            <p class="product-desc">Track your steps, heart rate and sleep with waterproof durable
+                                design.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 25 -->
+                    <div class="product-card-grid" style="cursor: pointer;"
+                        onclick="if(!event.target.closest('.price-wishlist')){ window.location.href=this.querySelector('a').href; }">
+                        <div class="product-card-img">
+                            <a href="product-details.html?id=25"><img src="assets/Image/tech/image 23.png"
+                                    alt="Lap"></a>
+                        </div>
+                        <div class="product-card-info">
+                            <div class="price-wishlist">
+                                <div class="product-card-price">
+                                    $1200.00
+                                    <span class="price-old">$1128.00</span>
+                                </div>
+                                <button class="btn-wishlist" style="margin-right: 5px;" title="Add to Cart"
+                                    onclick="var link=this.closest('.product-card-grid').querySelector('a[href*=\'id=\']'); if(link){var id=link.href.split('id=')[1]; addToCart(id);} event.stopPropagation();"><i
+                                        class="fa-solid fa-cart-shopping"></i></button>
+                                <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+                            </div>
+                            <div class="product-meta">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="rating-num">4.9</span>
+                            </div>
+                            <a href="product-details.html?id=25" class="product-card-title">Professional Workstation
+                                Laptop</a>
+                            <p class="product-desc">Optimized for video editing and 3D rendering with heavy-duty
+                                cooling.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination-wrap">
+                    <div class="show-select-wrap">
+                        <span style="font-size: 14px; color: #1C1C1C;">Show</span>
+                        <select class="show-select" style="width: 60px;">
+                            <option>9</option>
+                            <option>18</option>
+                            <option>27</option>
+                        </select>
+                    </div>
+                    <div class="pagination" style="margin-top: 0;">
+                        <button class="page-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Suppliers by Region -->
+        <section class="suppliers-section">
+            <h3>Suppliers by region</h3>
+            <div class="suppliers-grid">
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/AE@2x.png" alt="AE" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Arabic Emirates</span>
+                        <span class="url">shopname.ae</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/icon.png" alt="AU" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Australia</span>
+                        <span class="url">shopname.ae</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/US@2x.png" alt="US" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">United States</span>
+                        <span class="url">shopname.ae</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/RU@2x.png" alt="RU" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Russia</span>
+                        <span class="url">shopname.ru</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/IT@2x.png" alt="IT" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Italy</span>
+                        <span class="url">shopname.it</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/DK@2x.png" alt="DK" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Denmark</span>
+                        <span class="url">denmark.com.dk</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/FR@2x.png" alt="FR" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">France</span>
+                        <span class="url">shopname.com.fr</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/AE@2x.png" alt="AE" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Arabic Emirates</span>
+                        <span class="url">shopname.ae</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/CN@2x.png" alt="CN" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">China</span>
+                        <span class="url">shopname.ae</span>
+                    </div>
+                </div>
+                <div class="supplier-item">
+                    <img src="assets/Layout1/Image/flags/GB@2x.png" alt="GB" class="flag-icon">
+                    <div class="supplier-info">
+                        <span class="country">Great Britain</span>
+                        <span class="url">shopname.co.uk</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <h2>Subscribe on our newsletter</h2>
+            <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Email">
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+        </section>
+        </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/Layout/Brand/logo-colored.png" alt="Brand" class="logo-img">
+                </a>
+                <p>Best information about the company gies here but now lorem ipsum is</p>
+                <div class="social-links mt-20">
+                    <span class="social-circle"><i class="fa-brands fa-facebook-f"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-twitter"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-linkedin-in"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-instagram"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-youtube"></i></span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <a href="#"><img src="assets/Layout/Misc/market-button.png" alt="App Store" class="app-btn-img"></a>
+                    <a href="#"><img src="assets/Layout/Misc/market-button.png" alt="Google Play"
+                            class="app-btn-img"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <span>© 2026 Ecommerce. All Rights Reserved.</span>
+                <span class="footer-lang"><img src="https://flagcdn.com/w20/us.png" alt="US" class="lang-flag"> English
+                    ▼</span>
+            </div>
+        </div>
+    </footer>
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="menu-header">
+            <span class="menu-logo">Brand</span>
+            <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-list"></i> All Categories</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-fire"></i> Hot Offers</a></li>
+            <li><a href="#"><i class="fa-solid fa-box"></i> Gift Boxes</a></li>
+            <li><a href="#"><i class="fa-solid fa-briefcase"></i> Projects</a></li>
+            <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> My Cart</a></li>
+        </ul>
+        <div class="menu-footer">
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

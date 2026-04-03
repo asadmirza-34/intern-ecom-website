@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - Brand</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">
+                <img src="assets/Layout/Brand/logo-colored.png" alt="Brand" class="logo-img">
+
+            </a>
+
+            <div class="search-form">
+                <input type="text" class="search-input" placeholder="Search">
+                <select class="search-category">
+                    <option value="">All category</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="fashion">Fashion</option>
+                </select>
+                <button class="search-btn">Search</button>
+            </div>
+
+            <div class="header-actions">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <a href="profile.html" class="action-item active">
+                    <span class="action-icon"><i class="fa-solid fa-user"></i></span>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-message"></i></span>
+                    <span>Message</span>
+                </a>
+                <a href="profile.html" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-heart"></i></span>
+                    <span>Orders</span>
+                </a>
+                <a href="cart.html" class="action-item">
+                    <span class="action-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge" style="display: none;">0</span>
+                    </span>
+                    <span>My cart</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <div class="container header-nav">
+                <div class="nav-links">
+                    <a href="index.html#categories" class="active"><i class="fa-solid fa-bars"></i>&nbsp; All
+                        category</a>
+                    <a href="index.html#deals">Hot offers</a>
+                    <a href="#">Gift boxes</a>
+                    <a href="#">Projects</a>
+                    <a href="#">Menu item</a>
+                    <a href="index.html#contact">Help &nbsp;<i class="fa-solid fa-chevron-down"></i></a>
+                </div>
+                <div class="nav-controls">
+                    <div class="nav-lang">
+                        <select class="lang-select">
+                            <option value="en">English, USD</option>
+                            <option value="ur">Urdu, PKR</option>
+                        </select>
+                    </div>
+                    <div class="nav-ship">
+                        <span>Ship to</span>
+                        <img src="https://flagcdn.com/w20/de.png" alt="DE" class="ship-flag" id="header-ship-flag"
+                            style="width: 18px; border-radius: 2px;">
+                        <select class="ship-select" id="header-ship-select">
+                            <option value="de">DE</option>
+                            <option value="us">US</option>
+                            <option value="cn">CN</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Profile Section -->
+    <main class="container profile-container">
+
+        <!-- Sidebar -->
+        <aside class="profile-sidebar">
+            <div class="sidebar-user">
+                <div class="user-avatar"><i class="fa-solid fa-user"></i></div>
+                <h4>John Doe</h4>
+                <a href="#">Edit Profile</a>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="products.html"><i class="fa-solid fa-list"></i> Categories</a></li>
+                <li><a href="#favorites-section"><i class="fa-solid fa-heart"></i> Favorites</a></li>
+                <li><a href="#" class="active"><i class="fa-solid fa-box"></i> My orders</a></li>
+                <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+                <li><a href="#" class="sign-out"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sign Out</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <section class="dashboard-main">
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card stat-blue">
+                    <div class="stat-info">
+                        <span class="stat-label">Total Orders</span>
+                        <span class="stat-value">12</span>
+                    </div>
+                    <div class="stat-bar"></div>
+                </div>
+                <div class="stat-card stat-orange">
+                    <div class="stat-info">
+                        <span class="stat-label">Pending</span>
+                        <span class="stat-value">02</span>
+                    </div>
+                    <div class="stat-bar"></div>
+                </div>
+                <div class="stat-card stat-red">
+                    <div class="stat-info">
+                        <span class="stat-label">Wishlist</span>
+                        <span class="stat-value">08</span>
+                    </div>
+                    <div class="stat-bar"></div>
+                </div>
+            </div>
+
+            <!-- Recent Orders Table -->
+            <div class="orders-card">
+                <div class="card-header">
+                    <h3 class="card-title">Recent Orders</h3>
+                    <a href="#" class="view-all">View All</a>
+                </div>
+                <table class="orders-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Amount</th>
+                            <th style="text-align:right;">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Dynamically populated by script.js -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- My Favorites Card -->
+            <div class="orders-card favorites-card" id="favorites-section">
+                <div class="card-header">
+                    <h3 class="card-title">My Favorites</h3>
+                </div>
+                <div class="favorites-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; padding: 20px;">
+                    <!-- Dynamically populated by script.js -->
+                </div>
+            </div>
+
+            <!-- Promo Banner -->
+            <div class="promo-banner">
+                <div class="promo-content">
+                    <h2>Super discount on more than 100 USD</h2>
+                    <p>Have you ever finally just write dummy info</p>
+                </div>
+                <button class="btn-promo">Shop now</button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer Section (Simplified for match) -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/Layout/Brand/logo-colored.png" alt="Brand" class="logo-img">
+                </a>
+                <p>Best information about the company gies here but now lorem ipsum is</p>
+                <div class="social-links">
+                    <div class="social-circle"><i class="fa-brands fa-facebook"></i></div>
+                    <div class="social-circle"><i class="fa-brands fa-twitter"></i></div>
+                    <div class="social-circle"><i class="fa-brands fa-linkedin"></i></div>
+                    <div class="social-circle"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="social-circle"><i class="fa-brands fa-youtube"></i></div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <a href="#"><img src="assets/Layout/Misc/market-button.png" alt="App Store" class="app-btn-img"></a>
+                    <a href="#"><img src="assets/Layout/Misc/market-button.png" alt="Google Play"
+                            class="app-btn-img"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>© 2026 Ecommerce.</p>
+                <div class="footer-lang">
+                    <img src="https://flagcdn.com/w20/us.png" alt="US flag" class="lang-flag">
+                    <span>English</span>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="menu-header">
+            <span class="menu-logo">Brand</span>
+            <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-list"></i> All Categories</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-fire"></i> Hot Offers</a></li>
+            <li><a href="#"><i class="fa-solid fa-box"></i> Gift Boxes</a></li>
+            <li><a href="#"><i class="fa-solid fa-briefcase"></i> Projects</a></li>
+            <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> My Cart</a></li>
+        </ul>
+        <div class="menu-footer">
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

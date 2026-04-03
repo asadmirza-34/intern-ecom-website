@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand | Product Details</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-top">
+            <a href="index.html" class="logo">
+                <img src="assets/Layout/Brand/logo-colored.png" alt="Brand" class="logo-img">
+
+            </a>
+
+            <div class="search-form">
+                <input type="text" class="search-input" placeholder="Search">
+                <select class="search-category">
+                    <option value="">All category</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="fashion">Fashion</option>
+                </select>
+                <button class="search-btn">Search</button>
+            </div>
+
+            <div class="header-actions">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <a href="profile.html" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-user"></i></span>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-message"></i></span>
+                    <span>Message</span>
+                </a>
+                <a href="profile.html" class="action-item">
+                    <span class="action-icon"><i class="fa-solid fa-heart"></i></span>
+                    <span>Orders</span>
+                </a>
+                <a href="cart.html" class="action-item">
+                    <span class="action-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge" style="display: none;">0</span>
+                    </span>
+                    <span>My cart</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="header-bottom">
+            <div class="container header-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#categories"><i class="fa-solid fa-bars" style="margin-right:6px;"></i> All
+                            category</a></li>
+                    <li><a href="index.html#deals">Hot offers</a></li>
+                    <li><a href="#">Gift boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Menu item</a></li>
+                    <li><a href="#contact">Help <i class="fa-solid fa-chevron-down"
+                                style="font-size:12px; margin-left:4px;"></i></a></li>
+                </ul>
+                <div class="nav-controls">
+                    <div class="nav-lang">
+                        <select class="lang-select">
+                            <option value="en">English, USD</option>
+                            <option value="ur">Urdu, PKR</option>
+                        </select>
+                    </div>
+                    <div class="nav-ship">
+                        <span>Ship to</span>
+                        <img src="https://flagcdn.com/w20/de.png" alt="DE" class="ship-flag" id="header-ship-flag"
+                            style="width: 18px; border-radius: 2px;">
+                        <select class="ship-select" id="header-ship-select">
+                            <option value="de">DE</option>
+                            <option value="us">US</option>
+                            <option value="cn">CN</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> > <a href="products.html">Electronics</a> > <span id="bc-product-name">Product
+                Name</span>
+        </div>
+
+        <div class="product-details-wrap">
+            <!-- Left: Gallery -->
+            <div class="gallery-column">
+                <div class="gallery-main" id="mainImage">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=600&q=80"
+                        alt="Main product">
+                </div>
+                <div class="gallery-thumbs" id="gallery-thumbs">
+                    <div class="thumb-item active"><img
+                            src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=150&q=80"
+                            alt="thumb"></div>
+                    <div class="thumb-item"><img
+                            src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?auto=format&fit=crop&w=150&q=80"
+                            alt="thumb"></div>
+                </div>
+            </div>
+
+            <!-- Middle: Info -->
+            <div class="info-column">
+                <div class="stock-status">In stock</div>
+                <h1 class="product-title" id="pd-title">Select a Product</h1>
+
+                <div class="p-meta-box">
+                    <span class="rating-stars" id="pd-rating"><i class="fa-solid fa-star text-warning"></i><i
+                            class="fa-solid fa-star text-warning"></i><i class="fa-solid fa-star text-warning"></i><i
+                            class="fa-solid fa-star text-warning"></i><i
+                            class="fa-solid fa-star text-warning"></i></span> <span id="pd-rating-num">9.5</span>
+                    <span class="dot">•</span>
+                    <span><i class="fa-regular fa-comment-dots"></i> 32 reviews</span>
+                    <span class="dot">•</span>
+                    <span id="pd-orders"><i class="fa-solid fa-basket-shopping"></i> 100 orders</span>
+                </div>
+
+                <div class="price-box">
+                    <span class="price-current" id="pd-price-current">$0.00</span>
+                    <span class="price-old" id="pd-price-old"
+                        style="text-decoration: line-through; color: #505050; margin-left:10px;"></span>
+                </div>
+
+                <div class="specs-grid">
+                    <div class="spec-label">Price:</div>
+                    <div class="spec-val" id="pd-feat-price">Negotiable</div>
+
+                    <div class="spec-label">Type:</div>
+                    <div class="spec-val" id="pd-feat-type">Electronics</div>
+
+                    <div class="spec-label">Material:</div>
+                    <div class="spec-val" id="pd-feat-material">-</div>
+
+                    <div class="spec-label">Design:</div>
+                    <div class="spec-val" id="pd-feat-design">-</div>
+                </div>
+
+                <div class="variants-box">
+                    <div class="variant-row">
+                        <div class="variant-label">Color:</div>
+                        <select class="variant-select">
+                            <option>Black</option>
+                            <option>White</option>
+                            <option>Silver</option>
+                        </select>
+                    </div>
+                    <div class="variant-row">
+                        <div class="variant-label">Option:</div>
+                        <select class="variant-select">
+                            <option>Standard</option>
+                            <option>Pro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="actions-box">
+                    <button class="btn-buy">Buy now</button>
+                    <button class="btn-add-cart"><i class="fa-solid fa-cart-shopping"></i> Add to cart</button>
+                    <button class="btn-save"><i class="fa-regular fa-heart"></i> Save for later</button>
+                </div>
+            </div>
+
+            <!-- Right: Supplier -->
+            <div class="supplier-column">
+                <div class="supplier-card">
+                    <div class="sup-header">
+                        <div class="sup-avatar">R</div>
+                        <div class="sup-info">
+                            <h4>Supplier<br>Guanjoi Trading LLC</h4>
+                        </div>
+                    </div>
+                    <div class="sup-attr">
+                        <span><img src="https://flagcdn.com/w20/de.png" alt="DE"
+                                style="width:20px; border-radius: 2px;"></span> Germany, Berlin
+                    </div>
+                    <div class="sup-attr">
+                        <span><i class="fa-solid fa-shield-halved text-success"></i></span> Verified Seller
+                    </div>
+                    <div class="sup-attr">
+                        <span><i class="fa-solid fa-globe text-muted"></i></span> Worldwide shipping
+                    </div>
+
+                    <div class="sup-card-actions">
+                        <button class="btn btn-primary btn-full">Send inquiry</button>
+                        <button class="btn btn-outline btn-full">Seller's profile</button>
+                    </div>
+                </div>
+
+                <div class="text-center"
+                    style="font-size: 15px; text-align: center; color: var(--primary); cursor: pointer; font-weight: 500;">
+                    <i class="fa-regular fa-heart"></i> Save for later
+                </div>
+            </div>
+        </div>
+
+        <div class="page-layout">
+            <div class="details-tabs" style="flex: 1; grid-column: span 2;">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-target="desc">Description</button>
+                    <button class="tab-btn" data-target="reviews">Reviews</button>
+                    <button class="tab-btn" data-target="shipping">Shipping</button>
+                    <button class="tab-btn" data-target="about">About company</button>
+                </div>
+                <div class="tab-content">
+                    <div id="desc" class="tab-content-pane">
+                        <p id="pd-desc-text">Select a product to see details.</p>
+                        <table>
+                            <tr>
+                                <th>Certificate</th>
+                                <td>ISO-898921212</td>
+                            </tr>
+                            <tr>
+                                <th>Condition</th>
+                                <td>Brand New</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div id="reviews" class="tab-content-pane" style="display:none;">
+                        <p>No reviews yet. Be the first to review!</p>
+                    </div>
+                    <div id="shipping" class="tab-content-pane" style="display:none;">
+                        <p>Shipping available worldwide via DHL, FedEx, and standard post. Delivery time typically 5-15
+                            business days depending on location.</p>
+                    </div>
+                    <div id="about" class="tab-content-pane" style="display:none;">
+                        <p>We are a leading provider of high quality electronics items since 2012.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="recommended">
+            <h3 class="sec-title">Related products</h3>
+            <div class="rec-grid" id="related-products-grid">
+                <!-- Related products will be loaded here dynamically by script.js -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="assets/Layout/Brand/logo-colored.png" alt="Brand" class="logo-img">
+                </a>
+                <p>Best information about the company gies here but now lorem ipsum is</p>
+                <div class="social-links mt-20">
+                    <span class="social-circle"><i class="fa-brands fa-facebook-f"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-twitter"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-linkedin-in"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-instagram"></i></span>
+                    <span class="social-circle"><i class="fa-brands fa-youtube"></i></span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Get app</h4>
+                <div class="app-buttons">
+                    <a href="#"><img src="assets/Layout/Misc/market-button.png" alt="App Store" class="app-btn-img"></a>
+                    <a href="#"><img src="assets/Layout/Misc/market-button.png" alt="Google Play"
+                            class="app-btn-img"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <span>© 2026 Ecommerce. All Rights Reserved.</span>
+                <span class="footer-lang"><img src="https://flagcdn.com/w20/us.png" alt="US" class="lang-flag"> English
+                    ▼</span>
+            </div>
+        </div>
+    </footer>
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="menu-header">
+            <span class="menu-logo">Brand</span>
+            <button class="close-menu" id="close-menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-list"></i> All Categories</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-fire"></i> Hot Offers</a></li>
+            <li><a href="#"><i class="fa-solid fa-box"></i> Gift Boxes</a></li>
+            <li><a href="#"><i class="fa-solid fa-briefcase"></i> Projects</a></li>
+            <li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> My Cart</a></li>
+        </ul>
+        <div class="menu-footer">
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
