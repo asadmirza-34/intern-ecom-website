@@ -66,15 +66,9 @@ E-commerce web.week3/
 │
 └── README.md
 
-```
-
-## 🌍 Live Demo
-https://your-username.github.io/frontend-internship-website/
-
----
 
 ## 📌 GitHub Repository
-https://github.com/your-username/frontend-internship-website
+https://github.com/asadmirza-34/intern-ecom-website.git
 
 ---
 
